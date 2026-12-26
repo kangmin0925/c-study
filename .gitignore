@@ -1,0 +1,13 @@
+# 컴파일 결과물
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE 설정
+.vscode/
+.idea/
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
